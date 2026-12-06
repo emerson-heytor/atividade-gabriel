@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 
 const HEADERS = {
-  "X-Parse-Application-Id": import.meta.env.VITE_APP_ID,
-  "X-Parse-REST-API-Key": import.meta.env.VITE_REST_KEY,
+  "X-Parse-Application-Id": import.meta.env.VITE_BACK4APP_APP_ID,
+  "X-Parse-REST-API-Key": import.meta.env.VITE_BACK4APP_REST_KEY,
   "Content-Type": "application/json",
 };
 
@@ -58,7 +58,7 @@ function App() {
       <div class="p-4">
         <header>
           <h1 className="text-3xl font-bold bg-blue-950 text-white p-3">
-            Lista de Tarefas do Rafael
+            Lista de Tarefas do Emerson
           </h1>
         </header>
         <main className="flex flex-col gap-2">
@@ -67,7 +67,7 @@ function App() {
               class="border-1 border-solid border-gray-300 p-1"
               value={texto}
               onChange={(e) => setTexto(e.target.value)}
-              placeholder="dalee boy"
+              placeholder="Digita sua tarefa"
             />
             <button
               class="bg-blue-200 p-1 cursor-pointer"
