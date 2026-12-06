@@ -1,16 +1,17 @@
-# React + Vite
+# Lista de Tarefas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web desenvolvida para ajudar as pessoas a organizarem a semana, permitindo adicionar e remover tarefas a partir de qualquer dispositivo.
 
-Currently, two official plugins are available:
+🔗 **Acesse o site:** https://atividade-gabriel-nine.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- **Listar tarefas:** carrega automaticamente as tarefas salvas na nuvem.
+- **Adicionar tarefas:** cria e salva novas tarefas no banco de dados.
+- **Remover tarefas:** exclui tarefas concluídas ou indesejadas.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias e Serviços
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Frontend:** [React](https://react.dev/) e [Vite](https://vite.dev/)
+- **Backend / Banco de Dados:** [Back4App](https://www.back4app.com/) (Parse REST API)
+- **Hospedagem:** [Vercel](https://vercel.com/)
